@@ -1,0 +1,101 @@
+.contentPrincipal {
+    -fx-background-color: #33ecb9;
+}
+
+.ContentTop{
+    -fx-padding: 5px 5px; -fx-alignment: CENTER_LEFT;
+}
+
+
+.MainContent {
+    -fx-text-fill: #2c3e50;
+}
+
+.contentLeft{
+    -fx-padding: 30px 5px;
+}
+
+.btnCreate{
+    -fx-background-color: #1bb81d;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10 20; -fx-cursor: hand;
+    -fx-background-radius: 5;
+}
+
+.btnTable{
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10 20; -fx-cursor: hand;
+    -fx-background-radius: 5;
+}
+
+.btnClean{
+    -fx-background-color: #c37805;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10 20; -fx-cursor: hand;
+    -fx-background-radius: 5;
+}
+
+.ContentProduct{
+    -fx-background-color: #33ecb9;
+    -fx-border-radius: 10px;
+}
+
+.form{
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);
+}
+
+.col{
+    -fx-text-fill: #34495e;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.txtInput{
+    -fx-font-size: 14px;
+    -fx-padding: 8;
+}
+
+.btnCreateProducto{
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10 25;
+    -fx-cursor: hand;
+    -fx-background-radius: 5;
+}
+
+.lblHead{
+    -fx-text-fill: #2c3e50;
+}
+
+.contentTable{
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);
+}
+
+.lblList{
+    -fx-text-fill: #34495e;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.btnDelete{
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+    -fx-background-radius: 5;
+}
+
+.ContentTable {
+    -fx-background-color: #ffffff;
+    -fx-border-radius: 10px;
+}

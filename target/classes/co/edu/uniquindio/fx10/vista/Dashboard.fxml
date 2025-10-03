@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane fx:id="contenedorPrincipal" prefHeight="375.0" prefWidth="560.0" styleClass="contentPrincipal" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="co.edu.uniquindio.fx10.controlador.DashboardController">
+
+    <padding>
+        <Insets bottom="30" left="30" right="30" top="30" />
+    </padding>
+
+    <!-- Encabezado -->
+    <top>
+        <HBox spacing="20" styleClass="ContentTop">
+            <Label text="Dashboard de Productos">
+                <font>
+                    <Font name="System Bold" size="28" />
+                </font>
+            </Label>
+        </HBox>
+
+    </top>
+    <left>
+        <VBox spacing="20" styleClass="contentLeft">
+            <Button onAction="#onCreateProduct" prefHeight="40.0" prefWidth="154.0" styleClass="btnCreate" text="Crear Producto">
+                <font>
+                    <Font name="System Bold" size="14" />
+                </font>
+            </Button>
+
+            <Button onAction="#onTableProducts" prefHeight="40.0" prefWidth="156.0" styleClass="btnTable" text="Mostrar Productos">
+                <font>
+                    <Font name="System Bold" size="14" />
+                </font>
+            </Button>
+            <Button onAction="#onClear" prefHeight="40.0" prefWidth="155.0" styleClass="btnClean" text="Limpiar Pantalla">
+                <font>
+                    <Font name="System Bold" size="14" />
+                </font>
+            </Button>
+        </VBox>
+    </left>
+
+    <center>
+        <VBox fx:id="contentDashboard">
+
+        </VBox>
+    </center>
+
+</BorderPane>
